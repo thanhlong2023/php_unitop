@@ -1,16 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
+<?php
+//Xuất dữ liệu echo
+$a = 10;
+echo "Học PHP cơ bản {$a}"."<br>";
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cú pháp viết PHP</title>
-</head>
-
-<body>
-    <h1>Xin chào, tôi là
-        <?php echo "Hello, World!";?>
-    </h1>
-</body>
-
-</html>
+//Xuất du liệu print_r
+$my_array = array("PHP", "Java", "Python");
+echo "<pre>";
+print_r($my_array);
+echo "</pre>";
+?>
