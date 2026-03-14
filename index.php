@@ -1,29 +1,16 @@
-<!-- <?php
-echo "Tỗi đã làm việc với PHP";
-?> -->
+<!DOCTYPE html>
+<html lang="en">
 
-<?php
-class Rectangle{
-    public $width;
-    public $height;
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cú pháp viết PHP</title>
+</head>
 
-    public function __construct()
-    {
-        $this->width = 10;
-        $this->height = 5;
-    }
+<body>
+    <h1>Xin chào, tôi là
+        <?php echo "Hello, World!";?>
+    </h1>
+</body>
 
-    public function getPerimeter(){
-        return 2*($this->width + $this->height);
-    }
-
-    public function getArea(){
-        return $this->width * $this->height;
-    }
-}
-
-$a = new Rectangle();
-
-echo "Chu vi: " . $a->getPerimeter() . "<br>";
-echo "Diện tích: " . $a->getArea() . "<br>";
-?>
+</html>
