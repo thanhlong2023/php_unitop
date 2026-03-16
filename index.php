@@ -1,12 +1,16 @@
 <?php
 $x = 10;
 
-echo "x++ = " . $x++ . "<br>"; // Output: 10, then x becomes 11
-echo "x = " . $x . "<br>"; // Output: 11
-echo "++x = " . ++$x . "<br>"; // x becomes 12, then Output: 12
-echo "x-- = " . $x-- . "<br>"; // Output: 12, then x becomes 11
-echo "x = " . $x . "<br>"; // Output: 11
-echo "--x = " . --$x . "<br>"; // x becomes 10, then Output: 10
+//hàm kiểm tra số chẵn
+function isEven($num) {
+    return $num % 2 === 0;
+}
+if (isEven($x)) {
+    $x += 1; // tăng x lên 1 nếu x là số chẵn
+    echo "$x";
+} else {
+    echo "$x là số lẻ.";
+}
 
 ?>
 
