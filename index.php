@@ -1,15 +1,14 @@
 <?php
-// phép gán 
-$a = 5;
-$b = 10;
-$c = $a;
+$x = 10;
+$y = 5;
 
-$a += 2; // tương đương với $a = $a + 2;
-$b -= 3; // tương đương với $b = $b - 3;
-$c *= 4; // tương đương với $c = $c * 4;
-$b /= 2; // tương đương với $b = $b / 2;
-
-
+//biểu thức điều khiển
+//mệnh đề trong if là biểu thức điều khiện
+if ($x > $y) {
+    echo "x lớn hơn y";
+} else {
+    echo "x nhỏ hơn hoặc bằng y";
+}
 ?>
 
 <!-- php -S localhost:8000 -->
