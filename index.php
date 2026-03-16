@@ -1,35 +1,20 @@
 <?php
-$x = 10;
-
-if($x == 10){
-    echo "x is equal to 10";
+//for
+for ($i = 0; $i < 10; $i++) {
+    echo "The number is: $i <br>";
 }
-echo "<br>";
-if($x > 5) {
-    echo "x is greater than 5";
-} else {
-    echo "x is less than or equal to 5";
+//while
+$j = 0;
+while ($j < 10) {
+    echo "The number is: $j <br>";
+    $j++;
 }
-echo "<br>";
-if($x > 10) {
-    echo "x is greater than 10";
-} elseif ($x == 10) {
-    echo "x is equal to 10";
-} else {
-    echo "x is less than 10";
-}
-
-//nested if statements
-echo "<br>";
-if($x > 5) {
-    if($x < 15) {
-        echo "x is between 5 and 15";
-    } else {
-        echo "x is greater than or equal to 15";
-    }
-} else {
-    echo "x is less than or equal to 5";
-}
+//do while
+$k = 0;
+do {
+    echo "The number is: $k <br>";
+    $k++;
+} while ($k < 10);
 
 ?>
 
