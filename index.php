@@ -1,13 +1,12 @@
 <?php
-//string
-//nối .
-$str1 = "Hello";
-$str2 = "World";
-$str3 = $str1 . " " . $str2;
-echo $str3 . "<br>";
-//nối .=
-$str1 .= " " . $str2;
-echo $str1 . "<br>"; 
+$x = 10;
+
+echo "x++ = " . $x++ . "<br>"; // Output: 10, then x becomes 11
+echo "x = " . $x . "<br>"; // Output: 11
+echo "++x = " . ++$x . "<br>"; // x becomes 12, then Output: 12
+echo "x-- = " . $x-- . "<br>"; // Output: 12, then x becomes 11
+echo "x = " . $x . "<br>"; // Output: 11
+echo "--x = " . --$x . "<br>"; // x becomes 10, then Output: 10
 
 ?>
 
