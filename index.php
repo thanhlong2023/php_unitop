@@ -1,15 +1,34 @@
 <?php
 $x = 10;
 
-//hàm kiểm tra số chẵn
-function isEven($num) {
-    return $num % 2 === 0;
+if($x == 10){
+    echo "x is equal to 10";
 }
-if (isEven($x)) {
-    $x += 1; // tăng x lên 1 nếu x là số chẵn
-    echo "$x";
+echo "<br>";
+if($x > 5) {
+    echo "x is greater than 5";
 } else {
-    echo "$x là số lẻ.";
+    echo "x is less than or equal to 5";
+}
+echo "<br>";
+if($x > 10) {
+    echo "x is greater than 10";
+} elseif ($x == 10) {
+    echo "x is equal to 10";
+} else {
+    echo "x is less than 10";
+}
+
+//nested if statements
+echo "<br>";
+if($x > 5) {
+    if($x < 15) {
+        echo "x is between 5 and 15";
+    } else {
+        echo "x is greater than or equal to 15";
+    }
+} else {
+    echo "x is less than or equal to 5";
 }
 
 ?>
