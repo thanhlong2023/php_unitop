@@ -1,21 +1,14 @@
 <?php
-$x = 10;
-$y = 20;
-echo "x = $x and y = $y";
-echo "<br>";
-if($x > 5 && $y < 30) {
-    echo "x and y better than 5 and 30";
-}
-echo "<br>";
-if($x > 5 || $y < 30) {
-    echo "x or y better than 5 or 30";
-}
-echo "<br>";
-if(!($x > 5)) {
-    echo "x is not better than 5";
-}else{
-    echo "x is better than 5";
-}
+//string
+//nối .
+$str1 = "Hello";
+$str2 = "World";
+$str3 = $str1 . " " . $str2;
+echo $str3 . "<br>";
+//nối .=
+$str1 .= " " . $str2;
+echo $str1 . "<br>"; 
+
 ?>
 
 <!-- php -S localhost:8000 -->
